@@ -1186,5 +1186,17 @@
     ],
     "video": "",
     "type": "none-video"
+  },
+  "doll-len-uma-musume-pretty-derby-tamano-cross": {
+    "options": [
+      {
+        "name": "mini",
+        "fb_price": 200000,
+        "sp_price": 300000,
+        "sp_link": ""
+      }
+    ],
+    "video": "",
+    "type": "none-video"
   }
 }
