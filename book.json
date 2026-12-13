@@ -394,7 +394,7 @@
       {
         "name": "default",
         "fb_price": 600000,
-        "quantity": 1,
+        "quantity": 0,
         "sp_price": "Không hỗ trợ",
         "sp_link": "https://shopee.vn/clover.hcm"
       }
