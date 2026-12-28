@@ -101,7 +101,7 @@
     "video": "https://www.youtube.com/embed/ZnmPFbB3vws",
     "type": "none-video"
   },
-  "doll-len-blue-archive-tachibana-nozomi": {
+  "doll-len-blue-archive-tachibana-nozomi-mini": {
     "options": [
       {
         "name": "Mini",
@@ -110,8 +110,8 @@
         "sp_link": "https://shopee.vn/product/577527238/41452514837/"
       }
     ],
-    "video": "",
-    "type": "none-video"
+    "video": "https://www.youtube.com/embed/ymx8sdOpxv0",
+    "type": "short-video"
   },
   "doll-len-blue-archive-yutori-natsu": {
     "options": [
