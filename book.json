@@ -2481,5 +2481,18 @@
     ],
     "video": "https://www.youtube.com/embed/hTbjDdMe_CY",
     "type": "short-video"
+  },
+  "test-page-2": {
+    "options": [
+      {
+        "name": "default",
+        "fb_price": 250000,
+        "quantity": 3,
+        "sp_price": "",
+        "sp_link": "https://shopee.vn/"
+      }
+    ],
+    "video": "",
+    "type": "none-video"
   }
 }
